@@ -68,6 +68,8 @@
 
 Повороты используются для [балансировки АВЛ-деревьев](avl_tree.md#insert); выбор нужного поворота и обработка дисбаланса разобраны на следующем занятии: [одиночный поворот АВЛ](avl_tree.md#single), [двойной поворот](avl_tree.md#double), [таблицы балансировки](avl_tree.md#tables). Двойной поворот — композиция двух одиночных, а не особенность левого или правого направления.
 
+В красно-чёрном дереве повороты сочетаются с перекрашиваниями. На пятой лекции разобраны поворот, приводящий излом к прямой цепочке при вставке, и повороты, изменяющие цвета и положение брата или его детей при удалении. Само сохранение порядка ключей обеспечивается уже доказанным свойством поворота, а сохранение и восстановление чёрной высоты требует отдельных рассуждений: [вставка](red_black_tree.md#black-uncle), [удаление](red_black_tree.md#delete-table).
+
 <a name="sources"></a>
 
 ## Источники
@@ -76,3 +78,4 @@
 - [Лекция № 3, 60:09–1:05:24](../../lectures/lecture_03_retelling.md#rotate-cost) — ссылки, константная стоимость и разграничение поиска.
 - T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein. *Introduction to Algorithms*, 3rd ed., MIT Press, 2009, § 13.2, pp. 312–313, Fig. 13.2 — [текст раздела](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...). Сверены названия двух поворотов.
 - [Лекция № 4, 13:48–23:25](../../lectures/lecture_04_retelling.md#avl-single), [40:53–54:20](../../lectures/lecture_04_retelling.md#avl-rotation-review), [64:11–65:24](../../lectures/lecture_04_retelling.md#avl-delete-rotation) — использование поворотов в АВЛ и различие между одиночным и двойным случаями.
+- [Лекция № 5, 20:28–26:31](../../lectures/lecture_05_retelling.md#insert-black-uncle), [56:54–59:44](../../lectures/lecture_05_retelling.md#delete-red-sibling), [1:03:53–1:11:33](../../lectures/lecture_05_retelling.md#delete-near-red) — применение поворотов при восстановлении свойств красно-чёрного дерева.
