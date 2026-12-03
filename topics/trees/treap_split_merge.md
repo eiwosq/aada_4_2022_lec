@@ -105,6 +105,8 @@ Merge принимает $A,B$ при условии $\forall x\in A,\forall y\i
 
 Дальнейшие рекурсивные действия и базовые случаи merge оставлены до следующего занятия.
 
+**Ретроспективная сверка.** [Algorithms for Competitive Programming, Treap, Split/Merge](https://cp-algorithms.com/data_structures/treap.html) подтверждает рекурсивную структуру split, предусловие merge и выбор максимального приоритета корня. В источнике используется $\le k$ и $>k$, в лекции — $<k$ и $\ge k$; сохраняем лекционное ветвление. [R. Seidel, C. R. Aragon, *Randomized Search Trees*, 1996, § 2, рис. 3](https://faculty.washington.edu/aragon/pubs/rst96.pdf) описывает split/join через добавление и удаление служебного узла с двумя строгими границами, предполагая отсутствующий ключ разбиения. Это не подтверждает контракт двух строгих границ для существующего ключа. Корректность и $O(H+1)$ лекционного split проверены индукцией и числом уровней. Полный merge не добавляется раньше лекции.
+
 <a name="pending"></a>
 
 ## Границы разбора
@@ -119,3 +121,5 @@ Merge принимает $A,B$ при условии $\forall x\in A,\forall y\i
 - [Лекция № 6, 1:05:57–1:15:08](../../lectures/lecture_06_retelling.md#split) — рекурсивные ветви, обоснование переподключений, база и пример. Сложность и случай равенства формализованы по описанному алгоритму.
 - [Лекция № 6, 1:15:08–1:18:15](../../lectures/lecture_06_retelling.md#split-insert) — вставка композицией операций.
 - [Лекция № 6, 1:18:15–1:20:45](../../lectures/lecture_06_retelling.md#merge-start) — начало выбора корня merge и границы разбора.
+- [Algorithms for Competitive Programming, Treap, Split/Merge](https://cp-algorithms.com/data_structures/treap.html) — рекурсивное разбиение (иная сторона равенства) и выбор корня merge.
+- [R. Seidel, C. R. Aragon, *Randomized Search Trees*, 1996, § 2, рис. 3](https://faculty.washington.edu/aragon/pubs/rst96.pdf) — split/join и предпосылки.

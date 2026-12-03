@@ -74,6 +74,8 @@
 
 [Почему это не противоречит нижней границе](comparison_lower_bound.md#counting-sort) · [Использование стабильного подсчёта по разрядам](radix_sort.md#lsd).
 
+**Ретроспективная сверка.** [Кормен и др., *Introduction to Algorithms*, 3-е изд., 2009, § 8.2](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...) подтверждает накопленные суммы, стабильный обратный обход и время $\Theta(n+K)$ для стандартного варианта с полным массивом счётчиков. Прямой обход с началами блоков и сдвиг на минимум проверены по инварианту, а не приписаны учебнику.
+
 <a name="example"></a>
 
 ## Самостоятельный пример
@@ -99,3 +101,4 @@
 - [Лекция № 2, 30:09–34:09](../../lectures/lecture_02_retelling.md#counting-prefix) и [34:09–48:16](../../lectures/lecture_02_retelling.md#counting-placement) — накопленные суммы, размещение и смысл счётчиков.
 - [Лекция № 2, 48:16–54:04](../../lectures/lecture_02_retelling.md#counting-stability) — стабильность, прямой и обратный обход, итоговая сложность.
 - [Лекция № 2, 94:07–99:17](../../lectures/lecture_02_retelling.md#memory) — дополнительная память.
+- [Кормен и др., *Introduction to Algorithms*, 3-е изд., 2009, § 8.2](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...) — подсчёт, накопленные суммы, устойчивость и стоимость.

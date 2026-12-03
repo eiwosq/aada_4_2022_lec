@@ -60,6 +60,8 @@
 
 Отсортированный массив допускает логарифмический бинарный поиск, но вставка и удаление могут требовать линейных перемещений. В дереве при известной позиции можно переподключать ссылки. Чтобы сделать основные операции логарифмическими в худшем случае, поддерживают дополнительные ограничения формы, например [АВЛ-условие](avl_tree.md#definition).
 
+**Ретроспективная сверка.** [Кормен и др., *Introduction to Algorithms*, 3-е изд., 2009, §§ 12.1–12.3](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...) подтверждает глобальное свойство BST, операции и оценки по высоте. В книге допускается равенство с обеих сторон, поэтому её определение не заменяет одностороннюю договорённость лектора. [OpenDSA, § 12.11.1](https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all-0013bb43-a12f-4ab3-9b86-73b317f1e37e/fall-2024/Public_OpenDSA_F24/html/BST.html) использует именно лекционное правило. Границы высоты и контрпример к локальной проверке получены непосредственным выводом.
+
 <a name="example"></a>
 
 ## Самостоятельный пример
@@ -76,3 +78,4 @@
 - [Лекция № 3, 27:47–31:26](../../lectures/lecture_03_retelling.md#height) и [1:05:24–1:08:21](../../lectures/lecture_03_retelling.md#balance-motivation) — высота, стоимость и сравнение с массивом.
 - cppreference, [std::map::insert_or_assign](https://cppreference.com/cpp/container/map/insert_or_assign), [std::map::operator[]](https://en.cppreference.com/cpp/container/map/operator_at) — уточнение операции обновления значения.
 - [Лекция № 4, 02:38–04:47](../../lectures/lecture_04_retelling.md#duplicates) — подтверждение проблемы с дубликатами и рекомендация хранить их при одном узле.
+- [Кормен и др., *Introduction to Algorithms*, 3-е изд., 2009, §§ 12.1–12.3](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...) — операции и свойство поиска; [OpenDSA, § 12.11.1](https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all-0013bb43-a12f-4ab3-9b86-73b317f1e37e/fall-2024/Public_OpenDSA_F24/html/BST.html) — односторонняя политика равенства.

@@ -6,20 +6,26 @@
 | Дэн Гасфилд | Основной источник для строковых алгоритмов. | [Лекция № 1, 31:00–41:20](lectures/lecture_01_retelling.md#reading) |
 | Дональд Кнут | Самостоятельное чтение по длинной арифметике и повторение АВЛ-деревьев. | [Лекция № 1, вводная часть](lectures/lecture_01_retelling.md#intro) и [рекомендации по литературе](lectures/lecture_01_retelling.md#reading) |
 | Алгоритмическая вики и e-maxx | Дополнительные объяснения и примеры реализации. В шестой лекции вики ИТМО и e-maxx названы альтернативами англоязычной статье о декартовых деревьях. | [Лекция № 1, 31:00–41:20](lectures/lecture_01_retelling.md#reading); [Лекция № 6, 22:17–25:47](lectures/lecture_06_retelling.md#treap-reading) |
-| Raimund Seidel, Cecilia R. Aragon. *Randomized Search Trees*. Algorithmica 16(4–5), 464–497, 1996. [Библиографическая запись](https://dblp.org/rec/journals/algorithmica/SeidelA96.html) | Оригинальная англоязычная статья о рандомизированных деревьях поиска, рекомендованная лектором. Полные данные установлены по библиографии; статья пока не использована для восстановления доказательства. | [Лекция № 6, 22:17–25:47](lectures/lecture_06_retelling.md#treap-reading) |
+| Raimund Seidel, Cecilia R. Aragon. *Randomized Search Trees*. Algorithmica 16(4–5), 464–497, 1996. [Библиографическая запись](https://dblp.org/rec/journals/algorithmica/SeidelA96.html) | Оригинальная англоязычная статья о рандомизированных деревьях поиска, рекомендованная лектором. Первоначально проверена библиография; при ретроспективной сверке прочитаны § 2, § 3 (теорема 3.1) и вывод после леммы 4.8 в § 4.1. [Текст статьи](https://faculty.washington.edu/aragon/pubs/rst96.pdf). | [Лекция № 6, 22:17–25:47](lectures/lecture_06_retelling.md#treap-reading) |
 
 ## Издания для сверки
 
-В таблице указаны доступные экземпляры и страницы по печатной нумерации. В пересказах и тематических главах ссылка на книгу указывает конкретное место, по которому проверено утверждение или восполнен шаг рассуждения.
+В таблице указаны доступные экземпляры и страницы по печатной нумерации. Наличие издания в таблице не означает, что все его главы прочитаны. Фактически проверенные места указываются отдельно. В пересказах и тематических главах ссылка на книгу указывает конкретное место, по которому проверено утверждение или восполнен шаг рассуждения.
 
 | Издание | Где искать материал |
 |---|---|
 | Т. Кормен, Ч. Лейзерсон, Р. Ривест, К. Штайн. «Алгоритмы. Построение и анализ». 2-е изд., русский перевод, 2005 | Гл. 3 «Рост функций», с. 87. Гл. 8 «Сортировка за линейное время», с. 220. Гл. 13 «Красно-чёрные деревья», с. 336. Гл. 18 «B-деревья», с. 515. |
 | Д. Гасфилд. «Строки, деревья и последовательности в алгоритмах». Русский перевод И. В. Романовского, 2003 | § 2.2 о поиске Бойера — Мура, с. 39. § 2.3 об алгоритме Кнута — Морриса — Пратта, с. 46. Гл. 5 о суффиксных деревьях, с. 119. |
 | Д. Кнут. «Искусство программирования». Т. 2 «Получисленные алгоритмы». 3-е изд., русский перевод, 2001 | § 4.3 «Арифметика многократной точности» и § 4.3.1 «Классические алгоритмы» начинаются на с. 304. |
-| D. E. Knuth. *The Art of Computer Programming*. Vol. 3, *Sorting and Searching*. 2nd ed., Addison-Wesley, 1998 | § 6.2.3 *Balanced Trees*, с. 458. |
-| T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein. *Introduction to Algorithms*. 3rd ed., MIT Press, 2009 | Самостоятельно выбранное для сверки издание: § 13.2 *Rotations*, с. 312–313, рис. 13.2 ([текст](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...)). |
+| D. E. Knuth. *The Art of Computer Programming*. Vol. 3, *Sorting and Searching*. 2nd ed., Addison-Wesley, 1998 | § 6.2.3 *Balanced Trees*, с. 458 и далее; при ретроспективной сверке проверены с. 459–464, теорема A и алгоритм A. [Доступный фрагмент](https://rebelsky.cs.grinnell.edu/Courses/CSC301/2021Fa/files/Knuth-Balanced-Trees.pdf). |
+| T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein. *Introduction to Algorithms*. 3rd ed., MIT Press, 2009 | Самостоятельно выбранное для сверки издание: § 13.2 *Rotations*, с. 312–313, рис. 13.2; позднее проверены § 3.1, §§ 2.1–2.3, 8.1–8.4, глава 12 и §§ 13.1–13.4 ([текст](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...)). |
 
 ## Дополнительные справочные материалы
 
 - cppreference: [std::map::insert_or_assign](https://cppreference.com/cpp/container/map/insert_or_assign), [std::map::operator[]](https://en.cppreference.com/cpp/container/map/operator_at) — использованы для уточнения операции обновления значения в лекции № 3; не являются рекомендованными лектором источниками.
+
+- [OpenDSA, Binary Search Trees, § 12.11.3](https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all-0013bb43-a12f-4ab3-9b86-73b317f1e37e/fall-2024/Public_OpenDSA_F24/html/BST.html) — независимая сверка политики повторов.
+- [J. Kärkkäinen, Radix Sort, алгоритм 3.15, с. 98](https://www.cs.helsinki.fi/juha.karkkainen/opetus/10s/spa/lecture06.pdf) — стоимость счётчиков MSD.
+- [Ben Pfaff, GNU libavl 2.0.2, § 5.5.3](https://adtinfo.org/libavl.html/Deleting-an-AVL-Node-Step-3-_002d-Update.html) и [§ 5.5.4](https://adtinfo.org/libavl.html/Deleting-an-AVL-Node-Step-4-_002d-Rebalance.html) — восстановление АВЛ после удаления, с переводом знака баланса.
+- [Algorithms for Competitive Programming, Treap, Split/Merge](https://cp-algorithms.com/data_structures/treap.html) — split и merge; другое условие равенства.
+- [Отчёт ретроспективной сверки лекций 1–6](audit/lectures_01_06.md) — объём и ограничения.
