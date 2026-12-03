@@ -8,6 +8,7 @@
 - [Вставка](#insert)
 - [Высота и сложность](#height)
 - [Самостоятельный пример](#example)
+- [Поиск строковых ключей](#string-search)
 - [Источники](#sources)
 
 <a name="tree"></a>
@@ -70,6 +71,12 @@
 
 Сохранение структуры BST в файле и восстановление по прямому обходу обсуждаются отдельно в [главе о сериализации](tree_serialization.md#binary) по восьмой лекции.
 
+<a name="string-search"></a>
+
+## Поиск строковых ключей
+
+На десятой лекции уточнено условие оценок поиска: сравнение целых чисел фиксированной ширины считается константным, а лексикографическое сравнение строк может читать их общий префикс и первый различающийся символ. Для ключа длины $m$ и BST высоты $H$ в вершинах получаем $O((m+1)H+1)$, для гарантированно сбалансированного дерева из $N$ ключей — $O((m+1)\log(N+1)+1)$. При каждом сравнении обычный алгоритм вновь начинает читать строку с начала. [cppreference, lexicographical_compare](https://en.cppreference.com/cpp/algorithm/lexicographical_compare) подтверждает оценку сравнения. См. [модель стоимости](../analysis/asymptotic_bounds.md#string-cost) и альтернативную структуру [trie](../strings/trie.md).
+
 <a name="sources"></a>
 
 ## Источники
@@ -81,3 +88,4 @@
 - cppreference, [std::map::insert_or_assign](https://cppreference.com/cpp/container/map/insert_or_assign), [std::map::operator[]](https://en.cppreference.com/cpp/container/map/operator_at) — уточнение операции обновления значения.
 - [Лекция № 4, 02:38–04:47](../../lectures/lecture_04_retelling.md#duplicates) — подтверждение проблемы с дубликатами и рекомендация хранить их при одном узле.
 - [Кормен и др., *Introduction to Algorithms*, 3-е изд., 2009, §§ 12.1–12.3](https://studylib.es/doc/9559333/thomas-h.-cormen--charles-e.-leiserson--ronald-l.-rivest-...) — операции и свойство поиска; [OpenDSA, § 12.11.1](https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all-0013bb43-a12f-4ab3-9b86-73b317f1e37e/fall-2024/Public_OpenDSA_F24/html/BST.html) — односторонняя политика равенства.
+- [Лекция № 10, 13:09–16:25](../../lectures/lecture_10_retelling.md#bst-cost), [21:49–24:26](../../lectures/lecture_10_retelling.md#search-example) — зависимость поиска от длины ключа, повторное чтение префикса.
